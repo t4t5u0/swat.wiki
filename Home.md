@@ -20,4 +20,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 
 ## 使い方
 まず Windows Terminal を[インストール](https://www.microsoft.com/ja-jp/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab)します。  
+
+https://cdn.discordapp.com/attachments/422691044669390849/718146389346877440/unknown.png
+
 次に、[releaseページ](https://github.com/t4t5u0/swat/releases) のassetから最新版のzipを解凍します。好きな場所に展開したら、Windows Terminal を起動して、swat.exe をドラッグ・アンド・ドロップします。
