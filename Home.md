@@ -51,9 +51,10 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 以下では、コマンドを詳しく解説して行く
 
 - ap(append)  
+  キャラクタを追加するコマンド
   オプション
-    - -t
-    - -r
+    - -n
+      キャラクタにラベルを追加する。使えるのは、ch, en, npc, oth の末尾に数字を付け加えたものが使えます
 - kill
 - ch(change)
 - nick
