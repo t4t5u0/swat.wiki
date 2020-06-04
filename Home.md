@@ -82,7 +82,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
   - -r  
   抵抗短縮などで、技能の効果ラウンドを変更したいときに使用します。
 ---
-- rm [-t <characters>]  
+- rm <skills> [-t <characters>]  
   対象の技能を削除するコマンド
   オプション  
   - -t  
