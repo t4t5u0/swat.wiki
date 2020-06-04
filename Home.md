@@ -121,6 +121,9 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 - neko  
   にゃーんと返すコマンド。にゃーんがあると可愛いので
 
+## 開発について
+バグを報告したり、ドキュメントを改善したい場合は、[GitHubのIssue](https://github.com/t4t5u0/swat/issues)、または[Twitter](https://www.twitter.com/i4mwh4ti4m)までお願いします。
+
 ## 終わりに
 「ソードワールド2.5」は株式会社KADOKAWAとグループSNEが権利を保有する北沢慶氏およびグループSNEの著作物です。
 
