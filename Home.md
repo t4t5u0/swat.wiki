@@ -65,7 +65,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 - ch(change) <character>  
   追従するキャラクタを選択します。引数はキャラクタⅠ体のみです。
 ---
-- nick <characters> <-n> <nicknames>
+- nick <characters> <-n> <nicknames>  
   キャラクタにラベルをつけます。append で行ったラベル付けと同等の機能です。
   オプション  
   - -n  
