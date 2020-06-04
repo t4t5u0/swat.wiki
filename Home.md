@@ -50,7 +50,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 
 以下では、コマンドを詳しく解説して行く
 
-- ap(append) <characters> [-n <nicknames> ]  
+- ap(append) \<characters> [-n \<nicknames> ]  
   キャラクタを追加するコマンド。空白区切りで列挙することで、一度に複数のキャラクタを追加することができます。追加したキャラクタが一体の場合は、自動的に、技能を付与する対象として選択されます。  
   オプション
     - -n    
@@ -62,10 +62,10 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
   - --all  
      すべてのキャラクタを対象にします
 ---
-- ch(change) <character>  
+- ch(change) \<character>  
   追従するキャラクタを選択します。引数はキャラクタⅠ体のみです。
 ---
-- nick <characters> <-n> <nicknames>  
+- nick \<characters> \<-n> \<nicknames>  
   キャラクタにラベルをつけます。append で行ったラベル付けと同等の機能です。
   オプション  
   - -n  
@@ -74,7 +74,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 - ls  
   キャラクタ一覧を確認します。ラベルも同時に表示されます
 ---
-- ad(add) <skills> [-t <characters> -r <round>]  
+- ad(add) \<skills> [-t \<characters> -r \<round>]  
   技能を追加します。空白区切りで列挙することで、複数の技能や効果を同時に追加することができます。技能が複数見つかった場合は、番号を指定し、その番号の技能が追加されます。デフォルトでは、現在追従中のキャラクタに対して技能を付与します。
   オプション    
   - -t  
@@ -82,26 +82,26 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
   - -r  
   抵抗短縮などで、技能の効果ラウンドを変更したいときに使用します。
 ---
-- rm <skills> [-t <characters>]  
+- rm \<skills> [-t \<characters>]  
   対象の技能を削除するコマンド
   オプション  
   - -t  
   技能を削除する対象を選択します。他のコマンドと同様に、キャラクタ名やラベルを列挙することで、複数対象に技能を付与することができます。
   技能を削除
 ---
-- ck(check) <characters | --all>  
+- ck(check) \<characters | --all>  
   対象の技能を確認するコマンド
   オプション  
   - --all   
     すべてのキャラクタの技能を確認します
 ---
-- start <-t characters>  
+- start \<-t characters>  
   手番の開始を表すコマンド。同時にラウンドも経過します
 
   - -t 
 　　技能を削除する対象を選択します。他のコマンドと同様に、キャラクタ名やラベルを列挙することで、複数対象に技能を付与することができます。
 ---
-- end <-t characters>  
+- end \<-t characters>  
   手番の終了を表すコマンド
   オプション  
   - -t 
