@@ -51,7 +51,9 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 以下では、コマンドを詳しく解説して行く
 
 - ap(append)  
-    hoge
+  オプション
+    - -t
+    - -r
 - kill
 - ch(change)
 - nick
