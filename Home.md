@@ -17,3 +17,6 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 - キャラクタを複数切り替えながら技能の付与ができる
 - 複数のキャラクタに同時に付与ができる
 - 前回の結果保存ができるから、種族特徴とか常在効果も保存できる
+
+## 使い方
+まず Windows Terminal を[インストール}(https://www.microsoft.com/ja-jp/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab)します。
