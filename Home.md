@@ -50,7 +50,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 
 以下では、コマンドを詳しく解説して行く
 
-- ap(append) <characters> [-n <nicknames>]  
+- ap(append) <characters> [-n <nicknames> ]  
   キャラクタを追加するコマンド。空白区切りで列挙することで、一度に複数のキャラクタを追加することができます。追加したキャラクタが一体の場合は、自動的に、技能を付与する対象として選択されます。  
   オプション
     - -n    
