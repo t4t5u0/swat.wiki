@@ -34,6 +34,34 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 
 これで準備は完了です
 
-## コマンド解説
 基本的な使い方は、以下の通り
 ![](https://cdn.discordapp.com/attachments/422691044669390849/718151445911830538/unknown.png)
+
+- ap(append) コマンドでキャラクタを追加
+- ad(add) コマンドで技能や効果を追加
+- ck(check) コマンドで現在かかっていうる効果を確認
+- start コマンドでラウンドを進める。また、ラウンド開始時の処理を確認
+- end コマンドでラウンド終了時の処理を確認
+- kill コマンドで不要になったキャラクタを削除
+
+恐らくPLはこの処理で間に合うと思う
+
+## コマンド解説
+
+以下では、コマンドを詳しく解説して行く
+
+- ap(append) 
+- kill
+- ch(change)
+- nick
+- ls
+- ad(add)
+- rm
+- ck(check)
+- start
+- end
+- help
+- helps
+- reset
+- exit
+- neko
