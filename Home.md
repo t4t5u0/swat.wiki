@@ -106,7 +106,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
   - -t 
     他のコマンドと同様に、キャラクタ名やラベルを列挙し、複数対象に適用することができます。
 ---
-- help [cmd]
+- help [cmd]  
   他のコマンドのhelpを確認するためのコマンド
 ---
 - helps  
