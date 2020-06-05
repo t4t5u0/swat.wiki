@@ -30,7 +30,7 @@ SWAT(Sword World Assistant Tool) はソードワールド2.5向けのバフ・�
 
 好きな場所に展開したら、Windows Terminal を起動して、swat.exe をドラッグ・アンド・ドロップします。エンターキーを押したら、SWATが起動します。  
 
-![ドラッグ・アンド・ドロップをし、起動した画像]()  
+![ドラッグ・アンド・ドロップをし、起動した画像](https://cdn.discordapp.com/attachments/422691044669390849/718323714772697170/unknown.png)  
 
 これで準備は完了です
 
